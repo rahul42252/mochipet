@@ -7,3 +7,5 @@ This repository hosts the static landing page and the free macOS 1.6.0 beta for 
 Open index.html locally to preview the page. The site uses plain HTML, CSS, and JavaScript. It includes a browser-only timer, companion illustrations and three audio samples. The hero is a promotional illustration.
 
 Run `shasum -a 256 -c checksum.txt` from this directory to verify the ZIP.
+
+The dashboard tour and JSON examples use fictional activity. Installation images are vector illustrations. The feature directory and sample calculations describe the 1.6.0 build.

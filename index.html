@@ -9,19 +9,19 @@
 <meta property="og:title" content="Meet MochiPet, your Mac’s focus buddy">
 <meta property="og:description" content="Five desktop companions. 24 tricks. One small step back to your work.">
 <link rel="icon" href="cat.svg">
-<link rel="stylesheet" href="style.css?v=2">
-<script defer src="site.js"></script>
+<link rel="stylesheet" href="style.css?v=3">
+<script defer src="site.js?v=3"></script>
 </head>
 <body>
 <svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17 0q.2 5-5 6 0-4 5-6M21 8c-5 4-3 9 1 10-5 10-6 4-10 4s-5 6-9-3C0 12 4 4 10 7q2 1 4 0 4-2 7 1"/></symbol>
 <symbol id="spark" viewBox="0 0 40 50"><path d="M20 2 Q22 23 38 25 Q22 27 20 48 Q18 27 2 25 Q18 23 20 2Z" fill="currentColor" stroke="#352550" stroke-width="2.5" stroke-linejoin="round"/></symbol>
 <symbol id="sound" viewBox="0 0 24 24"><path d="M2 9h4l5-5v16l-5-5H2zM15 8q4 4 0 8m3-11q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol></svg>
-<header class="wrap"><a class="brand" href="#home"><img src="cat.svg" alt="" width="44" height="42">MochiPet</a><nav><a href="#features">Features</a><a href="#pets">Meet the pets</a><a href="#faq">FAQ</a></nav><a class="button small" href="#download"><svg aria-hidden="true"><use href="#apple"/></svg>Get MochiPet</a></header>
+<header class="wrap"><a class="brand" href="#home"><img src="cat.svg" alt="" width="44" height="42">MochiPet</a><nav><a href="#tour">Dashboard</a><a href="#guide">Features</a><a href="#privacy">Privacy</a><a href="#install">Install</a><a href="#faq">FAQ</a></nav><a class="button small" href="#download"><svg aria-hidden="true"><use href="#apple"/></svg>Get MochiPet</a></header>
 <main id="home">
 <section class="hero wrap">
 <div class="copy">
 <div class="tag"><i></i> Free Mac beta <span>·</span> v1.6.0</div>
-<h1>Focus with<br>a little <em>friend.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 Q142 -4 293 12 Q206 9 84 20" fill="none" stroke="#ffad6a" stroke-width="7" stroke-linecap="round"/></svg></em></h1>
+<h1>Focus with <br>a little <em>friend.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 Q142 -4 293 12 Q206 9 84 20" fill="none" stroke="#ffad6a" stroke-width="7" stroke-linecap="round"/></svg></em></h1>
 <p>Meet the desktop pet that keeps you company, nudges you when you drift, and cheers when you get back on track.</p>
 <div class="actions"><a class="button" href="#download"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a><a href="#pets" class="secondary">Pick a pet <span>↘</span></a></div>
 <small>Apple silicon &nbsp;·&nbsp; macOS 14+ &nbsp;·&nbsp; 1.9 MB ZIP</small>
@@ -33,6 +33,7 @@
 <button class="hear"><svg aria-hidden="true"><use href="#sound"/></svg>Pet Mochi</button>
 </div>
 </section>
+<div class="jump"><a href="#tour">Explore the dashboard</a><a href="#guide">Search features</a><a href="#privacy">What’s tracked?</a><a href="#install">How to install</a></div>
 <section id="features"><div class="wrap">
 <div class="kicker">A day with Mochi</div><h2>Small steps. <em>Big cheers.</em></h2>
 <div class="cards">
@@ -40,10 +41,115 @@
 <article><div class="demo note"><span>Welcome back! <b>♥</b></span></div><h3>Count the comebacks</h3><p>During a sprint, a longer distraction gets one quiet nudge. Come back to work and your pet celebrates the return.</p></article>
 <article><div class="demo music"><button class="dance"><svg aria-hidden="true"><use href="#sound"/></svg>Play dance chime</button></div><h3>Take a silly break</h3><p>Give your eyes a 20-second rest or ask for a trick. Try a dramatic faint, a royal wave, or the world’s tiniest slow clap.</p></article>
 </div></div></section>
+<section id="tour" class="wrap chapter">
+<div class="kicker">Inside MochiPet 1.6</div><h2>What did your day look like?</h2>
+<p class="lead">Try the four dashboard views below. These are simplified examples with fictional data. This page can’t see your apps or screen.</p>
+<div class="window">
+<div class="titlebar"><i aria-hidden="true"></i>MochiPet <span>Interactive example</span></div>
+<div class="modes" role="group" aria-label="Example dashboard views">
+<button aria-pressed="true" aria-controls="today">Today &amp; Timeline</button><button aria-pressed="false" aria-controls="daily">Daily Coach</button><button aria-pressed="false" aria-controls="chat">Ask Mochi</button><button aria-pressed="false" aria-controls="settings">Settings &amp; Privacy</button>
+</div>
+<div class="pane" id="today">
+<div class="spread"><h3>Screen Day Overview</h3><b>Today · 2h 40m tracked</b></div>
+<div class="scorebox"><div class="ring"><strong>90</strong><small>Score</small></div>
+<div><b>Focus Health</b><br>Best streak · 45m<br>App switches · 18</div>
+<div class="totals"><div class="stack" aria-hidden="true"></div>
+<div class="legend"><span>Deep Work <b>1h 30m</b></span><span>Learning <b>30m</b></span><span>Watching <b>20m</b></span><span>Distraction <b>10m</b></span><span>Neutral <b>10m</b></span></div></div></div>
+<div class="split"><div><h4>Top Apps &amp; Media</h4>
+<div class="rank"><b>Xcode</b><meter value="60" max="60">60m</meter>1h</div>
+<div class="rank"><b>Safari</b><meter value="50" max="60">50m</meter>50m</div>
+<div class="rank"><b>Figma</b><meter value="30" max="60">30m</meter>30m</div>
+<div class="rank"><b>Chrome</b><meter value="10" max="60">10m</meter>10m</div>
+<div class="rank"><b>Finder</b><meter value="10" max="60">10m</meter>10m</div></div>
+<div><h4>Screen &amp; Watch Reactions</h4><p class="quote">“Back in Figma! One small change, then a stretch?”</p><p>11:20 AM · Figma · Cheering</p></div></div>
+<h4>Recent Activity Timeline</h4>
+<div class="trail"><div><time>11:20 AM</time><b>Figma</b><span>Library · Cover sketches</span><strong>20m</strong></div><div><time>11:00 AM</time><b>Safari</b><span>YouTube · Café tour</span><strong>20m</strong></div><div><time>10:50 AM</time><b>Chrome</b><span>Reddit · Home</span><strong>10m</strong></div><div><time>10:35 AM</time><b>Xcode</b><span>ReadingList.swift</span><strong>15m</strong></div></div>
+<p class="hint">The app shows up to 20 recent activity blocks, 15 reactions and 10 top apps. Use Date to revisit a saved day. A VISION badge marks a reaction made with an image.</p>
+</div>
+<div class="pane" id="daily" hidden>
+<h3>Daily Habit Coach</h3><div class="split"><div><h4>What Was Bad</h4><b>20m watching spiral · Safari</b><p>11:00–11:20 AM · Medium</p><p>Try a ten-minute timer before opening a video.</p><b>10m distraction spiral · Chrome</b><p>10:50–11:00 AM · Medium</p></div><div><h4>Today’s Wins</h4><p>Two hours of work and learning, including a 45-minute focus streak.</p><h4>How You Can Improve</h4><p>Try a 25-minute sprint before checking your feed.</p></div></div><p class="hint">In the app, Deep AI Review adds a narrative about today when a provider is configured. The local report works without a key.</p>
+</div>
+<div class="pane" id="chat" hidden><h3>Ask Mochi</h3><p>Choose an example question to see a sample reply.</p>
+<div class="asks"><button>What went well?</button><button>Where did I drift?</button><button>What should I try?</button></div>
+<div class="reply"><img src="cat.svg" alt="" width="68"><p class="quote" aria-live="polite">You spent two hours working or learning. That 45-minute streak was your longest!</p></div>
+<p class="hint">In MochiPet, type a question or use the microphone. Send Now commits the live transcript, Cancel discards it and Stop Speaking interrupts the reply.</p></div>
+<div class="pane" id="settings" hidden><h3>Settings &amp; Privacy</h3><p>Example first-run preferences. Change them in the app using the gear on your pet’s panel.</p>
+<div class="split"><div><h4>AI Brain &amp; Screen Vision</h4><p>Provider · Built-in Smart Local</p><p>Reaction interval · 45 seconds</p><p>Browser Tab Inspection · On¹</p><p>Vision Screenshots · On²</p><p>Internet Lookup · On</p></div><div><h4>Voice &amp; Personality</h4><p>Personality · Balanced Coach</p><p>“Hey Mochi” · On¹</p><p>Speak replies aloud · On</p><p>Continuous conversation · On</p><p>Break reminder · 55 minutes</p></div></div>
+<p class="hint">¹ Requires macOS permission. ² Image capture also needs screen access and a configured AI provider. The built-in coach doesn’t use screenshots.</p></div>
+</div>
+<details class="explain"><summary>How did this day earn 90 out of 100?</summary>
+<p>Start at 50. Work and learning took 120 of 160 minutes, adding 30 points. Distraction and watching subtract 5.7. Infrequent app switches add 6, and the 45-minute streak adds 10. The result rounds to 90.</p>
+<p>The base calculation is <code>50 + [40 × (work + learning) − 38 × (distraction + 0.7 × watching)] / total</code>, using minutes. Neutral time counts toward total time. The final rounded score stays between 5 and 100.</p>
+<p>Under 12 switches an hour adds 6 if you worked or studied for over 20 minutes. Above 30, each extra switch per hour costs 0.45 points, up to 18. The app uses at least 15 minutes as the denominator. A best streak of 25 minutes adds 5 points, or 10 at 40 minutes.</p>
+<p>Work and learning blocks can join across gaps of up to 45 seconds. Other activity lasting over 30 seconds breaks the streak. These are estimates based on app use, so a score can miss real work.</p></details>
+</section>
 <section id="pets" class="wrap"><div class="kicker">Five 3D companions</div><h2>Who’s on your desk?</h2>
 <div class="picker" role="group" aria-label="Choose a companion to preview"></div>
 <div class="profile" aria-live="polite"><strong>Mochi · Fox-cat</strong><p>Round glasses, one fluffy tail, and a very convincing side-eye.</p></div>
 <p class="caption">All five pets can speak with lip sync and perform 24 tricks. Switch pets any time in the app.</p></section>
+<section id="privacy"><div class="wrap chapter">
+<div class="kicker">Tracking &amp; privacy</div><h2>What can Mochi see?</h2>
+<p class="lead">Activity monitoring starts when the app opens. To pause new activity samples and automatic screen reactions, use the paw menu → <b>Toggle Privacy Blindfold</b>. Hiding the pet, pausing a sprint or taking a break leaves logging on.</p>
+<div class="facts">
+<div><h3>On your Mac</h3><p>About every five seconds, MochiPet checks the frontmost app and idle time. It groups matching activity into blocks with app name, bundle ID, window or tab title (up to 160 characters), optional URL, category, start and end times. A change of app counts as a switch.</p><p>Browser inspection can read the active tab in Safari, Chrome, Arc, Brave and Edge. Full URLs may include search terms and sensitive identifiers.</p></div>
+<div><h3>What gets skipped</h3><p>MochiPet skips itself, blocked foreground apps and recognized sensitive contexts. Idle samples stop after 150 seconds, or 20 minutes for watching. Idle time is a filter, not a log of typed characters.</p><p>The filters look for labels like Incognito, Private Browsing and InPrivate, and some URL patterns. They can miss private windows. Add app names under Blocked Sensitive Apps and use the blindfold before sensitive work.</p></div>
+<div><h3>What can leave the Mac</h3><p>Cloud reactions can send app and window names, time and activity summaries. Vision can also send a JPEG of the display, including other visible windows. The capture excludes MochiPet and the cursor, contains no system audio and is resized to at most 1,024 pixels wide.</p><p>Cloud chat may include your question, up to six previous messages, recent screen context, flagged issues and top apps. Turning off screenshots alone still allows text context. Internet Lookup and Apple speech services work separately.</p></div>
+<div><h3>What stays on disk</h3><p>In Finder, choose Go → Go to Folder and enter <code>~/Library/Application Support/MochiPet/</code>. The <code>logs/</code> folder holds daily JSON files, switch counts, activity blocks, up to 200 reactions per day and any saved review. Reactions can include the app, title excerpt, mood, time, message and vision flag.</p><p>Settings, including any API key, are stored in <code>settings.json</code> in readable form. Keep that folder private. Chat history is held in memory. Screen images aren’t saved in daily logs.</p></div>
+</div>
+<details><summary>What does one saved activity block look like?</summary><p>This fictional entry from the daily file’s <code>spans</code> list shows the 20-minute Safari video in the dashboard example. Times here are UTC. The URL field can be absent when tab inspection is off.</p>
+<pre>{
+  "id": "DC787140-149A-418E-9107-5BD761886F89",
+  "appName": "Safari",
+  "bundleID": "com.apple.Safari",
+  "windowTitle": "YouTube · Café tour",
+  "url": "https://example.org/video/cafe",
+  "category": "watching",
+  "startTime": "2026-12-01T11:00:00Z",
+  "endTime": "2026-12-01T11:20:00Z"
+}</pre></details>
+<details><summary>How can I limit or clear my data?</summary><p>For a quieter setup, select Built-in Smart Local, turn off Browser Tab Inspection, Vision Screenshots, Internet Lookup, spontaneous chats, wake word and continuous voice, and leave screen and microphone access off. The activity log still runs while the pet is visible or hidden.</p><p>Privacy Blindfold pauses monitoring and wake-word listening. It doesn’t erase earlier data or prevent requests you start yourself, which can use the last known context. Quit the app to stop it entirely.</p><p>Settings &amp; Privacy → Activity Rules &amp; Privacy Guardrails → <b>Clear Today’s Log</b> resets today’s activity, switches, reactions and report. It leaves earlier dates, settings and chat history alone. There’s no automatic log expiry in 1.6.0. Quit first if you choose to remove older daily files in Finder.</p></details>
+</div></section>
+<section id="guide" class="wrap chapter">
+<div class="kicker">Feature guide · v1.6.0</div><h2>What else can Mochi do?</h2>
+<label for="find">Search controls, settings and tricks</label>
+<input id="find" type="search" placeholder="Try “slow clap”, “voice” or “sprint”">
+<div class="tools"><span id="matches" role="status"></span><button id="expand">Expand all</button></div>
+<div id="entries">
+<details><summary>Move, hide and control the pet</summary><p>Drag the floating pet anywhere on your screen. Click once for the quick panel with your current app, score, focus, watching and distraction times. Switch pets, ask a quick question, start a 25-minute sprint, talk, dance or open the coach and settings.</p><p>Double-click a 3D pet for a head rub. Right-click for tricks, breaks and voice controls. Click a speech bubble to open Ask Mochi, its microphone to talk or its close button to dismiss. Use the paw menu to bring the pet back or quit.</p></details>
+<details><summary>Choose a look, size and personality</summary><p>Settings &amp; Privacy → Pet Avatar &amp; Personality offers Mochi, Boba, Pebble, Nori and Byte. Switch between 2D and 3D, adjust size from 75% to 145%, and toggle speech bubbles. The 3D pets blink, turn, breathe and react with props such as a sprint headband or privacy blindfold. macOS Reduce Motion limits 3D movement.</p><p>Choose <b>Wholesome Cheerleader</b> for encouragement, <b>Balanced Coach</b> for practical feedback or <b>Sarcastic Roast-Bot</b> for playful teasing.</p></details>
+<details><summary>All 24 tricks, automatic reactions and dance moves</summary><p>Right-click a 3D companion → Pet Tricks. <b>Surprise Me</b> shuffles through all 24 before repeating. Use Wave a Paw, Twirl or Dance Party separately.</p>
+<p><b>Smug</b> · Deal With It, Your Majesty, As If, Judgmental Side-Eye, Diva Hair Flip, Talk to the Paw, Is That Your Best?, Sarcastic Bow.</p>
+<p><b>Silly</b> · Double Facepalm, Peekaboo, Tiny Sneeze, Forgot the Deadline, Giggle Fit, Dramatic Faint, Loading…, Who, Me?</p>
+<p><b>Showtime</b> · Dab, Disco Point, Robot Shuffle, Noodle Wiggle, Air Drums, Slow Clap, Popcorn Hops, Barrel Roll.</p>
+<p>Automatic Mood Tricks are silent, spaced at least a minute apart and skip sprints, look-away breaks and privacy mode. Toggle them under Pet Tricks. For manual tricks, check that 3D is enabled and Reduce Motion and the blindfold are off.</p></details>
+<details><summary>Start, pause and finish a focus sprint</summary><p>From the paw menu or right-click menu choose <b>Start 5m Quick Sprint</b> or <b>Start 25m Focus Sprint</b>. The countdown appears on the pet. Right-click to pause or resume. Stop Sprint ends it early.</p><p>Four consecutive distraction samples trigger one silent reminder. Two consecutive work or learning samples after that earn a welcome back. That’s roughly 20 seconds out and 10 seconds back. A finished sprint celebrates any comebacks. Watching has its own category and doesn’t trigger this particular nudge.</p></details>
+<details><summary>Take an eye break or set hydration reminders</summary><p>Right-click → 20s Look-Away Break. The countdown holds your sprint and preserves a manual pause. End Break stops it early. Under Pet Avatar &amp; Personality, adjust the break and hydration reminder from 20 to 120 minutes in five-minute steps. It starts at 55 minutes.</p></details>
+<details><summary>React Now, media detection and screen vision</summary><p>With another app frontmost, choose React to My Screen Now from the paw menu or React Now in the quick panel. The built-in mode uses app and title clues. Supported signals include YouTube, Netflix, Twitch, Disney+, VLC and IINA. A YouTube title containing “course”, “lecture” or “tutorial” can switch the category to Learning.</p><p>Set the automatic interval from 15 to 300 seconds in 15-second steps. A switch to watching or distraction can trigger an earlier reaction after 18 seconds. For image-based reactions, check macOS screen access, Enable Vision Screenshots and a configured vision-capable model. The app can fall back to local replies.</p></details>
+<details><summary>Activity rules, categories and keywords</summary><p>Under Activity Rules &amp; Privacy Guardrails, enter comma-separated Productive Keywords, Distraction Keywords and Blocked Sensitive Apps. Keywords match pieces of the app name, bundle ID, window title or URL.</p><p>Custom distraction terms come first, then media and social signals, productive rules, and learning signals. Unmatched activity is System &amp; Neutral. Xcode and Figma typically count as Deep Work, documentation as Learning &amp; Research, videos as Watching / Media and social feeds as Social &amp; Distraction.</p></details>
+<details><summary>Read your timeline, focus score and Daily Coach</summary><p>Choose Open Daily Coach &amp; Timeline. Today &amp; Timeline groups time by app, shows activity in reverse order and lists recent pet reactions. Select an earlier date to explore saved logs. Focus Health shows the score, longest streak and app switches.</p><p>Daily Coach highlights watching or distraction blocks of at least ten minutes, frequent switching, short streaks, and activity late at night. Findings include severity, time window and a suggested fix. See How You Can Improve and Today’s Wins. Deep AI Review uses today’s report even when you’re browsing an earlier date.</p><p><a href="#tour">Explore a worked example ↑</a></p></details>
+<details><summary>Ask Mochi, spontaneous chat and web lookup</summary><p>Use the quick question field or Ask Mochi to type “What distracted me today?”, request a joke, or ask for a dance. Tease / Chat and Let Mochi Start a Chat invite an unprompted comment. You can disable spontaneous chats in Voice, Siri &amp; Conversation.</p><p>Internet Lookup is on by default and works independently of the AI provider. Depending on the question, search or location terms can go to DuckDuckGo, Wikipedia or wttr.in. News lookups can fetch Hacker News stories. Turn it off in Ask Mochi or Settings.</p></details>
+<details><summary>“Hey Mochi”, microphone, lip sync and chimes</summary><p>Click Talk to Mochi or say “Hey Mochi” after granting microphone and speech recognition access. Wake-word listening requests on-device recognition where supported. Regular dictation may use Apple’s servers. Back-and-Forth Voice listens again after a spoken reply.</p><p>Pick an installed voice, adjust Speech Speed and choose Test Voice. Right-click → Preview Lip Sync when the microphone is idle and privacy mode is off. The mouth follows word timing with estimated shapes. Choose Stop Speaking to interrupt.</p><p>Speak Replies Aloud controls normal replies. Voice questions can still receive spoken answers. Mute Chimes separately to silence petting, sprint start, finish, rest and dance sounds.</p></details>
+<details><summary>Open Mac apps, run Shortcuts and use Siri</summary><p>Ask “Open Safari” or “Run shortcut Study Time” if you’ve already created a shortcut called Study Time. These commands can perform actions on your Mac. Only run shortcuts you trust.</p><p>In Apple Shortcuts, use Open URLs with <code>mochipet://talk</code> to toggle voice. Give the shortcut a name you can say to Siri. Other destinations are <code>mochipet://coach</code>, <code>mochipet://settings</code> and <code>mochipet://ask</code>. The ask link also accepts a URL-encoded question in the <code>q</code> parameter. Only open requests you recognize.</p></details>
+<details><summary>Configure local AI, Gemini, OpenAI or Ollama</summary><p>Under AI Brain &amp; Screen Vision, <b>Built-in Smart Local</b> uses rules without an API key. For <b>Google Gemini</b> or an <b>OpenAI-compatible</b> service, provide your own API key and model name. Check the OpenAI base URL before sending data. Providers may charge for requests.</p><p>For <b>Ollama</b>, start your local server and select a model you have installed. Enter the server URL (default <code>http://localhost:11434</code>) and model name. Keep the endpoint local if you want processing on your Mac. Choose a model that accepts images for vision. Turn vision off for text-only context.</p><p>Keep keys out of screenshots and shared folders. Review <a href="#privacy">data handling</a> before connecting any provider.</p></details>
+</div></section>
+<section id="install" class="wrap chapter">
+<div class="kicker">Illustrated Mac setup</div><h2>From ZIP to desk buddy</h2>
+<p class="lead">Check Apple menu → About This Mac for an Apple silicon chip and macOS 14 or later. Intel Macs, iPhones and Windows PCs aren’t supported.</p>
+<div class="steps">
+<div><svg viewBox="0 0 320 180" role="img" aria-label="Finder Downloads showing MochiPet-1.6.0.zip and the extracted app"><rect width="320" height="180" fill="#dbecff"/><rect x="18" y="18" width="284" height="144" rx="13" fill="white"/><path d="M18 51H302" stroke="#ccc"/><g fill="#ff7569"><circle cx="34" cy="34" r="5"/><circle cx="49" cy="34" r="5" fill="#ffd269"/><circle cx="64" cy="34" r="5" fill="#63cd91"/></g><text x="158" y="39">Downloads</text><rect x="29" y="64" width="262" height="39" rx="7" fill="#e2dbff"/><path fill="#ffbc59" d="M41 70h17l8 8v18H41Z"/><path d="M52 70v18" stroke="#462c32" stroke-width="4" stroke-dasharray="2"/><text x="175" y="89">MochiPet-1.6.0.zip</text><image href="cat.svg" x="35" y="110" width="36" height="35"/><text x="155" y="134">MochiPet.app</text></svg>
+<h3>1. Unzip the download</h3><p><a href="#download">Get the free beta</a>. In Finder → Downloads, double-click the ZIP once. If your browser already expanded it, look for MochiPet.app.</p></div>
+<div><svg viewBox="0 0 320 180" role="img" aria-label="Drag MochiPet.app to the Applications folder"><rect width="320" height="180" fill="#e7dcff"/><rect x="32" y="39" width="75" height="75" rx="19" fill="#594483"/><image href="cat.svg" x="39" y="46" width="63" height="61"/><path fill="#55acf4" d="M207 51h28l8 8h44v53h-80z"/><rect x="205" y="66" width="84" height="48" rx="5" fill="#79ccff"/><path stroke="#297ab8" d="M236 102l14-24m-6 0 14 24m-26-7h29" stroke-width="4" stroke-linecap="round"/><path d="M126 82h57m-12-12 12 12-12 12" fill="none" stroke="#7247d6" stroke-width="5" stroke-linecap="round"/><text x="70" y="139">MochiPet</text><text x="246" y="139">Applications</text></svg>
+<h3>2. Move and open</h3><p>Quit any earlier copy from the paw menu. Drag the app into Applications, then open it there. If macOS can’t verify this beta, stop and read the warning below.</p></div>
+<div><svg viewBox="0 0 320 180" role="img" aria-label="Paw menu in the Mac menu bar with Settings and AI Setup highlighted"><rect width="320" height="180" fill="#cef0db"/><rect width="320" height="32" fill="#ffffffaa"/><g fill="#2c2343"><circle cx="241" cy="10" r="2.8"/><circle cx="248" cy="10" r="2.8"/><circle cx="235" cy="14" r="2.6"/><circle cx="254" cy="14" r="2.6"/><ellipse cx="245" cy="20" rx="7" ry="5"/></g><rect x="26" y="35" width="252" height="132" rx="12" fill="white"/><text x="152" y="59">Start 5m Quick Sprint</text><text x="152" y="89">Toggle Privacy Blindfold</text><rect x="34" y="100" width="236" height="28" rx="6" fill="#ddd4ff"/><text x="152" y="120">Settings &amp; AI Setup…</text><text x="152" y="149">Quit MochiPet</text></svg>
+<h3>3. Find the paw</h3><p>Look in the Mac menu bar for the paw. Open <b>Settings &amp; AI Setup</b> to review permissions. Choose <b>Show / Hide Pet on Screen</b> if your companion is hidden.</p></div>
+</div>
+<aside class="warning"><strong>Seeing “MochiPet Not Opened”?</strong> Version 1.6.0 is ad hoc signed and hasn’t been notarized by Apple. macOS may block this download. Leave security protections enabled and wait for a notarized release if blocked. <a href="https://support.apple.com/en-us/102445">Read Apple’s guidance</a>.</aside>
+<details><summary>Which permissions do I need?</summary><p>Start with the timer and built-in coach. You can decline access to the screen, browser and microphone. The app still samples the active app unless you turn on Privacy Blindfold.</p>
+<p><b>Screen Recording</b> provides more window titles and allows optional vision. In Settings &amp; Privacy, use Reveal MochiPet.app and Open Screen Recording Settings. Under macOS Privacy &amp; Security, find Screen Recording or Screen &amp; System Audio Recording. If you choose to enable it, refresh the status and relaunch if prompted.</p>
+<p><b>Automation</b> lets MochiPet ask supported browsers for active tab titles and URLs. Enable Browser Tab Inspection and approve only browsers you want to include.</p>
+<p><b>Microphone and Speech Recognition</b> support voice input and “Hey Mochi.” For typed chat only, switch off the wake phrase and continuous conversation. Voice output and chimes have separate controls.</p></details>
+<details><summary>How do I check the download, update or uninstall?</summary><p>In Terminal, run <code>shasum -a 256 ~/Downloads/MochiPet-1.6.0.zip</code> and compare the result with the <a href="checksum.txt">published checksum</a>. A match checks file integrity only.</p><p>To update, quit the old app via the paw and replace the copy in Applications. Launch that copy to avoid duplicates. To uninstall, quit and move the app to the Bin. Your settings and logs live separately. Review <a href="#privacy">your local files</a> before deciding whether to keep them.</p><p><a href="https://support.apple.com/guide/mac-help/zip-and-unzip-files-and-folders-on-mac-mchlp2528/mac">Apple’s ZIP guide</a> · <a href="https://support.apple.com/guide/mac-help/install-and-uninstall-other-apps-mh35835/mac">Installing and removing Mac apps</a></p></details>
+</section>
 <section id="faq" class="wrap"><h2>Good to know</h2>
 <details><summary>Is MochiPet free?</summary><p>Yes. This beta includes all five pets, focus sprints, and daily focus reports. Optional cloud AI services may charge for usage.</p></details>
 <details><summary>What does MochiPet see?</summary><p>MochiPet logs activity on your Mac, including active apps and, with permission, window titles and browser tabs. Switch on Privacy Blindfold to pause tracking and screen capture. Pausing a sprint alone doesn’t pause logging.</p></details>
@@ -52,8 +158,8 @@
 <details><summary>Will it work on my Mac?</summary><p>You’ll need an Apple silicon Mac running macOS Sonoma 14 or later. This build doesn’t support Intel Macs, Windows, or mobile devices.</p></details>
 </section>
 <section id="download"><div class="wrap"><img src="cat.svg" width="78" alt=""><h2>Bring Mochi home.</h2><p>Free beta 1.6.0 &nbsp;·&nbsp; Apple silicon &nbsp;·&nbsp; macOS 14+</p>
-<div class="notice"><b>Before you download</b><br>This beta is ad hoc signed and hasn’t been notarized by Apple. macOS may block it from opening. If it does, wait for a notarized release.</div>
+<a class="setup" href="#install">See illustrated installation steps ↑</a><div class="notice"><b>Before you download</b><br>Activity logging starts at launch. <a href="#privacy">Review what’s tracked</a> before opening. This beta is ad hoc signed and hasn’t been notarized by Apple. macOS may block it from opening. If it does, wait for a notarized release.</div>
 <a class="button" download="MochiPet-1.6.0.zip" href="MochiPet-1.6.0.zip"><svg aria-hidden="true"><use href="#apple"/></svg>Download free beta</a>
 <small>1.9 MB ZIP &nbsp;·&nbsp; <a href="checksum.txt">SHA-256 checksum</a></small></div></section>
-</main><footer class="wrap"><a class="brand" href="#home"><img src="cat.svg" width="34" alt="">MochiPet</a><a href="#faq">Privacy &amp; FAQ</a></footer>
+</main><footer class="wrap"><a class="brand" href="#home"><img src="cat.svg" width="34" alt="">MochiPet</a><a href="#faq">Back to FAQ</a></footer>
 </body></html>

@@ -62,3 +62,39 @@ pets.forEach(([name,type,color,line],i)=>{
  }
  $('.picker').append(b)
 })
+
+const views=[...document.querySelectorAll('.modes button')]
+views.forEach(view=>view.onclick=()=>{
+  views.forEach(item=>{
+    item.setAttribute('aria-pressed',String(item===view))
+    document.getElementById(item.getAttribute('aria-controls')).hidden=item!==view
+  })
+})
+const replies=[$('.reply p').textContent,'You spent 10 minutes on Reddit and 20 watching a café tour. That’s half an hour in one stretch.','Try a 25-minute sprint in Figma before you switch to Safari. I’ll keep you company.']
+document.querySelectorAll('.asks button').forEach((question,i)=>question.onclick=()=>{
+  $('.reply p').textContent=replies[i]
+})
+const entries=[...document.querySelectorAll('#entries details')]
+const visibleEntries=()=>entries.filter(e=>!e.hidden)
+function expansions(){
+ const rows=visibleEntries()
+ $('#expand').hidden=!rows.length
+ $('#expand').textContent=rows.every(e=>e.open)?'Collapse all':'Expand all'
+}
+function searchGuide(){
+ const words=$('#find').value.trim().toLowerCase().split(/\s+/)
+ entries.forEach(e=>{
+   e.hidden=!words.every(w=>e.textContent.toLowerCase().includes(w))
+ })
+ const n=visibleEntries().length
+ $('#matches').textContent=n?n+' of '+entries.length+' topics':'No results. Try “privacy” or “tricks”.'
+ expansions()
+}
+entries.forEach(e=>e.ontoggle=expansions)
+$('#find').oninput=searchGuide
+$('#expand').onclick=()=>{
+ const rows=visibleEntries(),open=rows.some(e=>!e.open)
+ rows.forEach(e=>e.open=open)
+ expansions()
+}
+searchGuide()
