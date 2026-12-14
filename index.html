@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fffaf1">
+<title>MochiPet — A little company for your Mac</title>
+<meta name="description" content="Pick a 3D desktop pet, start a five-minute focus sprint, and get a little cheer when you come back to work. Free beta for Apple silicon Macs.">
+<meta property="og:title" content="Meet MochiPet, your Mac’s focus buddy">
+<meta property="og:description" content="Five desktop companions. 24 tricks. One small step back to your work.">
+<link rel="icon" href="cat.svg">
+<link rel="stylesheet" href="style.css">
+<script defer src="site.js"></script>
+</head>
+<body>
+<svg class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><symbol id="apple" viewBox="0 0 24 24"><path fill="currentColor" d="M17 0q.2 5-5 6 0-4 5-6M21 8c-5 4-3 9 1 10-5 10-6 4-10 4s-5 6-9-3C0 12 4 4 10 7q2 1 4 0 4-2 7 1"/></symbol>
+<symbol id="spark" viewBox="0 0 40 50"><path d="M20 2 Q22 23 38 25 Q22 27 20 48 Q18 27 2 25 Q18 23 20 2Z" fill="currentColor" stroke="#352550" stroke-width="2.5" stroke-linejoin="round"/></symbol>
+<symbol id="sound" viewBox="0 0 24 24"><path d="M2 9h4l5-5v16l-5-5H2zM15 8q4 4 0 8m3-11q7 7 0 14" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/></symbol></svg>
+<header class="wrap"><a class="brand" href="#home"><img src="cat.svg" alt="" width="44" height="42">MochiPet</a><nav><a href="#features">Features</a><a href="#pets">Meet the pets</a><a href="#faq">FAQ</a></nav><a class="button small" href="#download"><svg aria-hidden="true"><use href="#apple"/></svg>Get MochiPet</a></header>
+<main id="home">
+<section class="hero wrap">
+<div class="copy">
+<div class="tag"><i></i> Free Mac beta <span>·</span> v1.6.0</div>
+<h1>Focus with<br>a little <em>friend.<svg viewBox="0 0 300 24" preserveAspectRatio="none" aria-hidden="true"><path d="M5 18 Q142 -4 293 12 Q206 9 84 20" fill="none" stroke="#ffad6a" stroke-width="7" stroke-linecap="round"/></svg></em></h1>
+<p>Meet the desktop pet that keeps you company, nudges you when you drift, and cheers when you get back on track.</p>
+<div class="actions"><a class="button" href="#download"><svg aria-hidden="true"><use href="#apple"/></svg>Download for Mac</a><a href="#pets" class="secondary">Pick a pet <span>↘</span></a></div>
+<small>Apple silicon &nbsp;·&nbsp; macOS 14+ &nbsp;·&nbsp; 1.9 MB ZIP</small>
+</div>
+<div class="scene">
+<div class="halo"></div><svg class="star s1" aria-hidden="true"><use href="#spark"/></svg><svg class="star s2" aria-hidden="true"><use href="#spark"/></svg><svg class="star s3" aria-hidden="true"><use href="#spark"/></svg>
+<div class="bubble" aria-live="polite">Five minutes together?</div>
+<button class="pet" aria-label="Pet Mochi and hear a chime"><img src="mochi.png" fetchpriority="high" alt="Illustration of Mochi, a fluffy orange and cream fox-cat with round glasses and a tiny laptop"></button>
+<button class="hear"><svg aria-hidden="true"><use href="#sound"/></svg>Pet Mochi</button>
+</div>
+</section>
+<section id="features"><div class="wrap">
+<div class="kicker">A day with Mochi</div><h2>Small steps. <em>Big cheers.</em></h2>
+<div class="cards">
+<article><div class="demo timer"><span>05:00</span><button aria-label="Start five-minute demo timer">▶</button></div><h3>Start small</h3><p>Pick a five-minute sprint for the task you’ve been avoiding, or settle in for 25. Pause whenever you need to.</p></article>
+<article><div class="demo note"><span>Welcome back! <b>♥</b></span></div><h3>Count the comebacks</h3><p>During a sprint, a longer distraction gets one quiet nudge. Come back to work and your pet celebrates the return.</p></article>
+<article><div class="demo music"><button class="dance"><svg aria-hidden="true"><use href="#sound"/></svg>Play dance chime</button></div><h3>Take a silly break</h3><p>Give your eyes a 20-second rest or ask for a trick. Try a dramatic faint, a royal wave, or the world’s tiniest slow clap.</p></article>
+</div></div></section>
+<section id="pets" class="wrap"><div class="kicker">Five 3D companions</div><h2>Who’s on your desk?</h2>
+<div class="picker" role="group" aria-label="Choose a companion to preview"></div>
+<div class="profile" aria-live="polite"><strong>Mochi · Fox-cat</strong><p>Round glasses, one fluffy tail, and a very convincing side-eye.</p></div>
+<p class="caption">All five pets can speak with lip sync and perform 24 tricks. Switch pets any time in the app.</p></section>
+<section id="faq" class="wrap"><h2>Good to know</h2>
+<details><summary>Is MochiPet free?</summary><p>Yes. This beta includes all five pets, focus sprints, and daily focus reports. Optional cloud AI services may charge for usage.</p></details>
+<details><summary>What does MochiPet see?</summary><p>MochiPet logs activity on your Mac, including active apps and, with permission, window titles and browser tabs. Switch on Privacy Blindfold to pause tracking and screen capture. Pausing a sprint alone doesn’t pause logging.</p></details>
+<details><summary>Does anything leave my Mac?</summary><p>The default coach runs locally. If you enable cloud AI, your chosen provider may receive context and screenshots. Web lookups send queries online. Voice features use macOS speech services and require microphone and speech recognition permissions.</p></details>
+<details><summary>Can I make my pet quieter?</summary><p>Right-click your pet to mute chimes or turn off automatic tricks. Voice output has a separate switch in Settings. You can also switch to 2D companions.</p></details>
+<details><summary>Will it work on my Mac?</summary><p>You’ll need an Apple silicon Mac running macOS Sonoma 14 or later. This build doesn’t support Intel Macs, Windows, or mobile devices.</p></details>
+</section>
+<section id="download"><div class="wrap"><img src="cat.svg" width="78" alt=""><h2>Bring Mochi home.</h2><p>Free beta 1.6.0 &nbsp;·&nbsp; Apple silicon &nbsp;·&nbsp; macOS 14+</p>
+<div class="notice"><b>Before you download</b><br>This beta is ad hoc signed and hasn’t been notarized by Apple. macOS may block it from opening. If it does, wait for a notarized release.</div>
+<a class="button" download="MochiPet-1.6.0.zip" href="MochiPet-1.6.0.zip"><svg aria-hidden="true"><use href="#apple"/></svg>Download free beta</a>
+<small>1.9 MB ZIP &nbsp;·&nbsp; <a href="checksum.txt">SHA-256 checksum</a></small></div></section>
+</main><footer class="wrap"><a class="brand" href="#home"><img src="cat.svg" width="34" alt="">MochiPet</a><a href="#faq">Privacy &amp; FAQ</a></footer>
+</body></html>
