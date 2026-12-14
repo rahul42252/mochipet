@@ -75,3 +75,10 @@ footer .brand{font-size:22px}
 @media(max-width:800px){nav{display:none}header{height:77px}.brand{font-size:22px}.brand img{width:35px}.small{font-size:14px;padding:10px 14px}.hero{display:flex;flex-direction:column;text-align:center;padding:37px 0 68px}.tag{margin:auto}.copy p{margin:0 auto 25px;max-width:440px}.actions{justify-content:center;gap:22px}h1{font-size:clamp(44px,12.2vw,77px);margin:21px 0 25px}.scene{width:min(94%,450px);margin-top:48px}.bubble{font-size:14px;padding:8px 13px}.hear{font-size:14px;padding:8px 12px}.cards{grid-template-columns:1fr;max-width:500px;margin:35px auto 0;gap:22px}article{padding:22px 26px 28px}.demo{font-size:17px;height:94px}.picker{flex-wrap:wrap}.picker button{flex:0 0 28%;max-width:115px;font-size:15px;padding:7px 2px;border-radius:17px}.picker{row-gap:19px}#features,#pets,#download{padding:65px 0}#faq{padding:16px 0 75px}summary{font-size:18px}}
 @media(max-width:385px){.small svg,.secondary span{display:none}.actions{gap:10px;flex-wrap:wrap}.secondary{font-size:14px}small{font-size:12px}.button:not(.small){padding:13px 14px}.copy p{font-size:16px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+/* Keep labels legible with wider fallback fonts. */
+body{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif}
+.brand,h1,h2,h3{font-family:ui-rounded,"SF Pro Rounded","Avenir Next",system-ui,sans-serif;font-weight:700;letter-spacing:-.035em}
+.actions,.button,.secondary{white-space:nowrap}
+.actions{flex-wrap:wrap}
+@media(max-width:480px){.actions{gap:14px}.actions .button{font-size:15px;padding:14px}.secondary{font-size:14px;gap:4px}.secondary span{font-size:19px}.small{font-size:13px;padding:10px 12px}}
+@media(max-width:359px){.actions{flex-direction:column}.brand{font-size:19px}}
